@@ -1,0 +1,17 @@
+# Libros PDF (con copyright, no se publican)
+*.pdf
+
+# Entorno virtual de Python
+.venv/
+
+# Cachés de Python
+__pycache__/
+*.py[cod]
+
+# Imágenes temporales de renderizado del escaneo
+.render/
+
+# Configuración local del IDE / herramientas
+.claude/
+.vscode/
+.idea/
